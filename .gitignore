@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+
+# Builds de Angular
+dist/
+.angular/cache/
+
+# Carpeta de ajustes del editor (personales)
+.vscode/
+!.vscode/extensions.json
+
+# Archivos de SO
+.DS_Store
+Thumbs.db
+
+# Variables/entornos (si las tuvieras)
+*.env
+src/environments/*.local.ts

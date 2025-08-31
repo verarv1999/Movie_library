@@ -1,0 +1,11 @@
+<header class="topbar">
+  <nav class="tabs">
+    <a routerLink="/search"   routerLinkActive="active" [routerLinkActiveOptions]="{ exact:true }">Buscar</a>
+    <a routerLink="/pending"  routerLinkActive="active">Pendientes</a>
+    <a routerLink="/watched"  routerLinkActive="active">Vistas</a>
+  </nav>
+</header>
+
+<main class="container">
+  <router-outlet></router-outlet>
+</main>
